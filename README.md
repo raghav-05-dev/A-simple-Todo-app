@@ -43,19 +43,34 @@ A clean violet-themed UI with:
 ## 📁 Project Structure
 
 ```
-itask/
+TODO APP/
 │
-├── src/
-│   ├── components/
-│   │   └── navbar.jsx        # Top navigation bar
+├── node_modules/                  # Installed npm packages
+│
+├── public/                        # Static assets served directly
+│   ├── favicon.svg                # App favicon
+│   └── icons.svg                  # Icon assets
+│
+├── src/                           # Main source code
+│   ├── assets/                    # Images, fonts, and other assets
 │   │
-│   ├── App.jsx               # Root component — all core todo logic lives here
-│   └── main.jsx              # React entry point
+│   ├── components/                # Reusable React components
+│   │   └── Navbar.jsx             # Top navigation bar
+│   │
+│   ├── App.css                    # Component-level styles for App
+│   ├── App.jsx                    # Root component — all core todo logic lives here
+│   ├── index.css                  # Global CSS styles (Tailwind directives)
+│   └── main.jsx                   # React entry point, renders App into the DOM
 │
-├── tailwind.config.js
-├── package.json
-└── README.md
-```
+├── .gitignore                     # Files and folders excluded from Git
+├── eslint.config.js               # ESLint configuration for code linting
+├── index.html                     # Main HTML template (Vite entry point)
+├── package-lock.json              # Exact dependency version lock file
+├── package.json                   # Project metadata and npm scripts
+├── postcss.config.js              # PostCSS config (required for Tailwind CSS)
+├── README.md                      # Project documentation
+├── tailwind.config.js             # Tailwind CSS theme and plugin configuration
+└── vite.config.js                 # Vite bundler configuration
 
 ---
 
